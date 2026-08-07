@@ -7,12 +7,24 @@ Elegant, luminous visualizations of data architecture, systems, and quiet infras
 
 ---
 
+### Samples (preview only — full resolution in the paid pack)
+
+![Sample 1](https://drive.google.com/uc?export=view&id=1L4BiIZtoFVRLYfMDT6XzzDURcC6bJLaF)
+
+![Sample 2](https://drive.google.com/uc?export=view&id=193XwG0RvJEOhx9LuE0YqBL1yhyqCxvZ6)
+
+![Sample 3](https://drive.google.com/uc?export=view&id=1xndaOFILetj4JLSzgb5ByvWZcosT58OH)
+
+![Sample 4](https://drive.google.com/uc?export=view&id=1bgZ2s0ir2XxkamP8sdmyf2-2rGyASuLt)
+
+---
+
 ### Purchase
 
 **$12** · Instant digital download  
 [Buy Quiet Systems Vol. 1 →](https://buy.stripe.com/5kQeVd8eE0Xr6tWg8XfnO00)
 
-After payment you receive a direct download of the full pack (12 images + LICENSE).
+After payment you receive a direct download of the full high-resolution pack (12 images + LICENSE).
 
 ---
 
