@@ -9,13 +9,13 @@ Elegant, luminous visualizations of data architecture, systems, and quiet infras
 
 ### Samples (preview only — full resolution in the paid pack)
 
-![Sample 1](https://drive.google.com/uc?export=view&id=1L4BiIZtoFVRLYfMDT6XzzDURcC6bJLaF)
+![Sample 1](https://drive.google.com/thumbnail?id=1L4BiIZtoFVRLYfMDT6XzzDURcC6bJLaF&sz=w800)
 
-![Sample 2](https://drive.google.com/uc?export=view&id=193XwG0RvJEOhx9LuE0YqBL1yhyqCxvZ6)
+![Sample 2](https://drive.google.com/thumbnail?id=193XwG0RvJEOhx9LuE0YqBL1yhyqCxvZ6&sz=w800)
 
-![Sample 3](https://drive.google.com/uc?export=view&id=1xndaOFILetj4JLSzgb5ByvWZcosT58OH)
+![Sample 3](https://drive.google.com/thumbnail?id=1xndaOFILetj4JLSzgb5ByvWZcosT58OH&sz=w800)
 
-![Sample 4](https://drive.google.com/uc?export=view&id=1bgZ2s0ir2XxkamP8sdmyf2-2rGyASuLt)
+![Sample 4](https://drive.google.com/thumbnail?id=1bgZ2s0ir2XxkamP8sdmyf2-2rGyASuLt&sz=w800)
 
 ---
 
